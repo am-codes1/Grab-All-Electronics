@@ -1,0 +1,8 @@
+name=Grab All Electronics
+author=Undefined
+modversion=0.5
+poster=
+id=GrabAllElectronics
+versionMin=41.0
+description=Adds a context menu option to grab all electronics from zombies. Useful so you can dismantle them later when you've read the skillbooks.
+url=
